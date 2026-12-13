@@ -1,0 +1,36 @@
+h1{
+    display:inline;
+}
+
+p{
+color:darksalmon
+}
+img{
+    width: 600px;
+    height: 600px;
+}
+.first{
+    border: 2px solid rgb(232, 28, 174);
+   padding: 10px;/* padding used to provide the spacing between the content and the element and effect the elment size*/
+    margin: 10px;/*margin Margin is the space outside an element, separating it from other elements.
+Purpose: It creates outer spacing around the element, pushing it away from neighboring elements.*/
+    background-color: lightgrey;
+    text-align: center;
+    color: #f50d28;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.second{
+
+ text-align: center;
+ color: rgb(217, 236, 10)
+
+}
+span{
+    color: #ef710b;
+     font-style:italic;
+}
+a{
+    text-decoration: none;
+    color: blue;
+    font-size: 20px;
+}
