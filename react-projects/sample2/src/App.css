@@ -1,0 +1,37 @@
+
+.card{
+  background-color: rgb(217, 242, 154);
+ overflow-wrap: anywhere; /* prevents long words/URLs from overflowing */
+max-width: 500px;       /* stops the card from eating half the screen */
+  
+  padding:10px;
+  border-radius: 3px;
+  font-display: block;
+  
+}
+
+.card img{
+  width:400px;
+  height:400px;
+  border-radius: 20px;
+  margin-top: 3px;
+  object-fit: cover;
+  align-items: center;
+}
+.card button
+{
+  background-color: rgb(239, 228, 130);
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+  text-shadow: 2px;
+  
+  justify-content: center;
+  margin-left:100px;
+}
+.parnet
+{
+  display: flex;
+  flex-direction: row; /* places items side by side */
+  gap: 20px;           /* space between cards */
+  /* centers them horizontally */
+  flex-wrap: wrap;
+}
